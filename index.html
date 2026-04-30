@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Swiper CSS подключение -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <!-- кастомные стили -->
+    <link href="./main.css" rel="stylesheet">
+
+    <title>Tanya Slider</title>
+</head>
+<body>
+    <div class="container">
+        <div class="swiper"> <!--главный кондейнер для слайдера-->
+            <div class="swiper-wrapper"> <!--лента со слайдерами-->
+                <div class="swiper-slide">🐭</div>
+                <div class="swiper-slide">🐼</div>
+                <div class="swiper-slide">🐸</div>
+            </div> <!-- .swiper-wrapper -->
+            <div class="swiper-scrollbar"></div>
+            <!--    <div class="swiper-pagination"></div> пагинация (точки)-->
+            <div class="swiper-button-prev"></div> <!--стрелка влево-->
+            <div class="swiper-button-next"></div> <!--стрелка вправо-->
+        </div> <!-- .swiper -->
+
+        <!--полноэкранный блок-->
+        <div class="full-width"></div>
+
+        <!-- Слайдер внутри блока-->
+        <div class="content">
+            <!--левая часть-->
+            <div class="content__block content__text"></div>
+
+            <!--правая часть-->
+            <div class="content__block content_slider">
+                <div class="swiper"> <!--главный кондейнер для слайдера-->
+                    <div class="swiper-wrapper"> <!--лента со слайдерами-->
+                        <div class="swiper-slide">✨</div>
+                        <div class="swiper-slide">🍀</div>
+                        <div class="swiper-slide">🌒</div>
+                    </div> <!-- .swiper-wrapper -->
+                    <div class="swiper-pagination"></div> <!--пагинация (точки)-->
+                    <div class="swiper-button-prev"></div> <!--стрелка влево-->
+                    <div class="swiper-button-next"></div> <!--стрелка вправо-->
+                </div> <!-- .swiper -->
+            </div>
+        </div>
+    </div> <!-- .container -->
+
+
+
+    <!-- Swiper JS подключение -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+     <!-- Инициализация Swiper -->
+    <script>
+    const swiper = new Swiper('.swiper', {
+        loop: true,
+        slidesPerView: 1,
+        spaceBetween: 10,
+        navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+        },
+        pagination: { el: '.swiper-pagination', clickable: true },
+        scrollbar: { el: '.swiper-scrollbar', draggable: true},
+        // autoplay: { delay: 2000, pauseOnMouseEnter: true},
+    });
+    </script>
+</body>
+</html>
